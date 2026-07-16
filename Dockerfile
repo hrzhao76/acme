@@ -21,8 +21,5 @@ RUN \
     curl -L -o ${KUBECTL} "https://dl.k8s.io/release/$(curl -L -s https://dl.k8s.io/release/stable.txt)/bin/linux/amd64/kubectl" && \
     chmod +x ${KUBECTL}
 
-COPY get_cert_update_ssl.sh /opt/get_cert_update_ssl.sh
-RUN chmod +rx /opt/get_cert_update_ssl.sh
-
-COPY get_cert_update_ssl_with_websrv.sh /opt/get_cert_update_ssl_with_websrv.sh
-RUN chmod +rx /opt/get_cert_update_ssl_with_websrv.sh
+COPY get_cert.sh /opt/get_cert.sh
+RUN chmod +rx /opt/get_cert.sh
